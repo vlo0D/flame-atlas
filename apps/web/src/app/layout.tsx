@@ -26,6 +26,11 @@ export const metadata: Metadata = {
   },
   description:
     "How much of NASA's microgravity combustion evidence applies to a given crew atmosphere, and what is missing.",
+  verification: {
+    other: {
+      "msvalidate.01": "E3ABC4E8F39890C97230CCF0CBC06D9F",
+    },
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
